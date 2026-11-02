@@ -2,14 +2,10 @@
 
 ## 2.51 (2026-08-06)
 
-For GAP 4.16.0.
-
  * (06/08/26) fixed two bugs described in issue #28 (Robynn Corveleyn)
               added new test file robynn.tst
 
 ## 2.49 (2025-10-02)
-
-For GAP 4.15.0.
 
  * (01/10/25) fixed long-standing error in RootIdentities
               which finally enables Merve Simsek's example to complete.
@@ -17,31 +13,21 @@ For GAP 4.15.0.
 
 ## 2.48 (2024-08-27)
 
-For GAP 4.13.1.
-
  * (27/08/24) small fix in MonoidPresentationFpGroup method
 
 ## 2.47 (2024-06-02)
-
-For GAP 4.13.1.
 
  * (02/06/24) small fix in rws.tst - order of elq8 changed in gapdev
 
 ## 2.46 (2024-01-23)
 
-For GAP 4.12.2.
-
  * (23/01/24) minor changes; correct email address
 
 ## 2.45 (2023-02-09)
 
-For GAP 4.12.2.
-
  * (23/12/22) changed email address and other personal details
 
 ## 2.44 (2022-06-04)
-
-For GAP 4.11.1.
 
  * (04/06/22) extensive revision of idrels.* adding a large number 
               of operations for log sequences and identities
@@ -49,8 +35,6 @@ For GAP 4.11.1.
  * (02/11/21) introduced PrintUsingLabels and other Print commands 
 
 ## 2.43 (2021-04-08)
-
-For GAP 4.10.1.
 
  * (08/04/21) Switch CI to use GitHub Actions 
  * (16/02/19) added License field in PackageInfo.g 
