@@ -127,7 +127,7 @@ The logged rewriting system has relations
   <HorLine/>
 </Table> 
 
-Here is the Cayley graphs of <M>S_3</M>, 
+Here is the Cayley graph of <M>S_3</M>, 
 with the solid arrows forming the spanning tree:
 <Alt Only="HTML">&lt;img src="./graphics/cayley-s3.jpg">&lt;/img></Alt>
 <Alt Only="LaTeX">\vspace{10pt}\centerline{\resizebox{100mm}{!}{\includegraphics{./graphics/cayley-s3.jpg}}}</Alt>
@@ -704,7 +704,7 @@ where the monoid elements are transformed into their normal forms.
 <P/> 
 The collection of saturated sets of these module polynomials 
 is then reduced as far as possible, and the minimal set obtained 
-returned as the <C>IdentityYSequences</C> of the group. 
+is returned as the <C>IdentityYSequences</C> of the group. 
 The group relator sequences corresponding to these module polynomials 
 form the <C>IdentitiesAmongRelators</C> for the group. 
 <P/>

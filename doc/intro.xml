@@ -96,7 +96,7 @@ and is an identity Y-sequence if it evaluates to the identity in <C>F</C>.
 An identity Y-sequence represents an identity among the relators 
 of the group presentation. 
 The main function of the package is to produce a set of Y-sequences 
-which generate the module of identites among relators, and further, 
+which generate the module of identities among relators, and further, 
 that this set be minimal in the sense that every element in it 
 is needed to generate the module.
 <P/>

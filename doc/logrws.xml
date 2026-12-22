@@ -37,7 +37,7 @@ correspond to the <M>12</M> initial rules in section <Ref Sect="init-rules"/>.
 Rules of the form <M>g^{-1} \to G</M> and <M>gG \to id</M> 
 apply to the monoid presentation, but not to the group presentation, 
 so are given an empty logged component. 
-The remaining four rules, which corresppond to the relators 
+The remaining four rules, which correspond to the relators 
 <M>r \in [a^4, b^4, abab^{-1}, a^2b^2]</M> 
 are given logged components <M>[r,[\,[n,id]\,], id]</M> 
 for <M>n \in [9..12]</M>.
@@ -89,7 +89,7 @@ gap> PrintLnUsingLabels( r1, genfmq8, q8labs );
 
 Note that <M>r1</M> has length <M>25</M>, three more than 
 the length <M>22</M> of <C>q1</C> in <Ref Sect="one-pass-KB"/>. 
-This because the three rules <M>b^2 \to a^2;~ a^3 \to A;~ b^3 \to B</M> 
+This is because the three rules <M>b^2 \to a^2;~ a^3 \to A;~ b^3 \to B</M> 
 each appear twice, with alternative logged components. 
 <P/>
 If we write <M>a,b,A,B</M> for <C>M1,M2,M3,M4</C> 

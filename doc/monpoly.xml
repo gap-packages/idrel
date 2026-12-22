@@ -120,7 +120,7 @@ gap> Print( mpr, "\n" );
          Arg="poly, coeff, word" />
 <Description>
 The function <C>AddTermMonoidPoly</C> adds a new term, 
-given by its coeffiecient and word, to an existing polynomial.
+given by its coefficient and word, to an existing polynomial.
 <P/>
 </Description>
 </ManSection>
@@ -211,7 +211,7 @@ where the monoid is given by a complete presentation.
 This function reduces the words of the polynomial 
 (elements of the free monoid) with respect to the complete rewrite system. 
 The words of the reduced polynomial are normal forms for the elements 
-of the monoid presented by that rewite system. 
+of the monoid presented by that rewrite system. 
 The list of rules <C>r2</C> is displayed in section 2.3.3. 
 <P/>
 </Description>
